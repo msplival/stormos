@@ -1,7 +1,7 @@
 FROM ubuntu:24.04
 
 LABEL maintainer="general@stormos.hr"
-LABEL description="⚡ StormOS 1.0 Bura — Prva hrvatska Linux distribucija"
+LABEL description="⚡ StormOS 1.0 Bura — Prva PRAVA hrvatska Linux distribucija"
 LABEL version="1.0-bura"
 
 # Suppress interactive prompts

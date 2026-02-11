@@ -1,4 +1,4 @@
-# ⚡ StormOS — Prva hrvatska Linux distribucija
+# ⚡ StormOS — Prva PRAVA hrvatska Linux distribucija
 
 <p align="center">
   <img src="branding/stormos-banner.png" alt="StormOS Banner" width="600">
@@ -28,7 +28,7 @@
 
 ## Što je StormOS?
 
-**StormOS** je prva hrvatska Linux distribucija bazirana na Ubuntu LTS-u. Dizajniran za slobodu, optimiziran za domovinu.
+**StormOS** je prva PRAVA hrvatska Linux distribucija, a bazirana je na Ubuntu LTS-u. Dizajnirana za slobodu, optimiziran za domovinu.
 
 Ime je inspirirano operacijom Oluja (kolovoz 1995.) — jer ako možemo osloboditi teritorij, možemo osloboditi i vaš desktop.
 

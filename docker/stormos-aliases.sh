@@ -11,5 +11,5 @@ alias general='sudo'
 alias ako-ne-znas-sta-je-bilo='history'
 
 # StormOS info
-alias stormos-version='echo "⚡ StormOS 1.0 Bura — Prva hrvatska Linux distribucija"'
+alias stormos-version='echo "⚡ StormOS 1.0 Bura — Prva PRAVA hrvatska Linux distribucija"'
 alias stormos-packages='cat /usr/share/stormos/packages.list'

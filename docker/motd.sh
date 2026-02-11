@@ -23,7 +23,7 @@ echo -e "  ${WHITE}╚══════╝   ╚═╝    ╚═════╝
 echo -e "  ${RED}██${WHITE}██${RED}██${WHITE}██${RED}██${WHITE}██${RED}██${WHITE}██${RED}██${WHITE}██${RED}██${WHITE}██${RED}██${WHITE}██${RED}██${WHITE}██${RED}██${WHITE}██${RED}██${WHITE}██${RED}██${WHITE}██${RED}██${WHITE}██${RED}██${WHITE}██${RED}██${WHITE}██${RED}██${NC}"
 echo -e "  ${WHITE}██${RED}██${WHITE}██${RED}██${WHITE}██${RED}██${WHITE}██${RED}██${WHITE}██${RED}██${WHITE}██${RED}██${WHITE}██${RED}██${WHITE}██${RED}██${WHITE}██${RED}██${WHITE}██${RED}██${WHITE}██${RED}██${WHITE}██${RED}██${WHITE}██${RED}██${WHITE}██${RED}██${WHITE}██${NC}"
 echo ""
-echo -e "  ${WHITE}${BOLD}Prva hrvatska Linux distribucija${NC}"
+echo -e "  ${WHITE}${BOLD}Prva PRAVA hrvatska Linux distribucija${NC}"
 echo -e "  ${CYAN}Verzija 1.0 \"Bura\" — bazirana na Ubuntu LTS${NC}"
 echo ""
 echo -e "  ${DIM}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
